@@ -1,11 +1,11 @@
-IT'S IN A RAR FILE BECAUSE FOR SOME REASON IT WON'T LET ME UPLOAD IT PROPERLY IM SORRY!!!
+# ox_inventory
 
+A complete inventory system for FiveM, implementing items, weapons, shops, and more without any strict framework dependency.
 
-# OX_INVENTORY-REDESING
-
-![bef12900992ed9a78efec3940280df8e](https://github.com/user-attachments/assets/f232dc8d-4c1c-4c01-baf4-230f297d4473)
-![1f6168ca31ce0e60fc089ff99cdb8c42](https://github.com/user-attachments/assets/eb15ec46-a7d2-4eab-8fe7-a1c01d4a0db7)
-![bef3f92eea0648973d3b388e731e5d96](https://github.com/user-attachments/assets/886f7dfa-6def-4225-8d04-c0bc95d229ff)
+![](https://img.shields.io/github/downloads/overextended/ox_inventory/total?logo=github)
+![](https://img.shields.io/github/downloads/overextended/ox_inventory/latest/total?logo=github)
+![](https://img.shields.io/github/contributors/overextended/ox_inventory?logo=github)
+![](https://img.shields.io/github/v/release/overextended/ox_inventory?logo=github)
 
 ## 📚 Documentation
 
@@ -53,6 +53,15 @@ We do not guarantee compatibility or support for third-party resources.
 - Containers allow access to stashes when using an item, like a paperbag or backpack.
 - Access gloveboxes and trunks for any vehicle.
 - Random item generation inside dumpsters and unowned vehicles.
+
+## Custom Changes (MFL)
+
+### UI Refinements
+- **Shop Pricing**: Prices in shops are now displayed at the top-left of each slot with a smaller font size (10px) to prevent overlap with item labels.
+- **Alignment**: Price labels are perfectly aligned with weight/count labels for a cleaner UI.
+
+### New Items
+- **Wallet (Cartera)**: A specialized 5-slot container designed exclusively for storing money, black money, bank cards, and identification documents.
 
 ## Copyright
 
