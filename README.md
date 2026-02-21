@@ -2,10 +2,12 @@
 
 A complete inventory system for FiveM, implementing items, weapons, shops, and more without any strict framework dependency.
 
-![](https://img.shields.io/github/downloads/overextended/ox_inventory/total?logo=github)
-![](https://img.shields.io/github/downloads/overextended/ox_inventory/latest/total?logo=github)
-![](https://img.shields.io/github/contributors/overextended/ox_inventory?logo=github)
-![](https://img.shields.io/github/v/release/overextended/ox_inventory?logo=github)
+![bfb9a2fdd099b72ecad87c3c08948dac](https://github.com/user-attachments/assets/017a8263-1578-4c43-8fff-4ff6d4d7368a)
+![d952e55d8f4b99062e4f9b1f9dc0e2a2](https://github.com/user-attachments/assets/efa0015f-e22a-44d3-9297-86f0a4a60bf5)
+![46d59d8df6c14399cdfef772e5278af4](https://github.com/user-attachments/assets/ae95e12c-c0f2-4272-a65c-2c00c818d0a1)
+![10f146d04f4ae01bcaebd337969ad12e](https://github.com/user-attachments/assets/55753a5e-1c0f-428f-ba3d-9bb3c5c0009a)
+![d1e1f26c944b1cfe9365c5f54b3f5267](https://github.com/user-attachments/assets/1e865b9f-f593-45b5-a83d-6da67167a152)
+
 
 ## 📚 Documentation
 
